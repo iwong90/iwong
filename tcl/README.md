@@ -1,1 +1,1 @@
-ini adalah kumpulan script tcl
+ini adalah kumpulan script tcl eggdrop silahkan di pergunakan dengan bijak
